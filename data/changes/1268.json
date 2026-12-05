@@ -1,0 +1,13 @@
+{
+  "id": 1268,
+  "version": "1.3.5.1.48982",
+  "date": "Friday, 04 December 2026 - 06:59 AM EST",
+  "files": [
+    {
+      "name": "client/locations/response.json",
+      "diff_text": "['data']\n    ['locations']\n        ['Streets']\n            ['BossLocationSpawn']\n                ['Kolontay']\n                    ['BossChance']\n-                    (Old) 0\n+                    (New) 60\n                    ['SpawnMode']\n-                        (Removed) ['2']: pvp-season\n                ['Kaban']\n                    ['SpawnMode']\n-                        (Removed) ['2']: pvp-season\n        ['Factory Day']\n            ['BossLocationSpawn']\n                ['Tagilla']\n                    ['SpawnMode']\n-                        (Removed) ['2']: pvp-season\n        ['Customs']\n            ['BossLocationSpawn']\n                ['Reshala']\n                    ['SpawnMode']\n-                        (Removed) ['2']: pvp-season\n                ['Cultist']\n                    ['SpawnMode']\n-                        (Removed) ['2']: pvp-season\n        ['Woods']\n            ['BossLocationSpawn']\n                ['Shturman']\n                    ['SpawnMode']\n-                        (Removed) ['2']: pvp-season\n                ['Cultist']\n                    ['SpawnMode']\n-                        (Removed) ['2']: pvp-season\n        ['Shoreline']\n            ['BossLocationSpawn']\n                ['Sanitar']\n                    ['SpawnMode']\n-                        (Removed) ['2']: pvp-season\n                ['Cultist']\n                    ['SpawnMode']\n-                        (Removed) ['2']: pvp-season\n        ['Reserve']\n            ['BossLocationSpawn']\n                ['Glukhar']\n                    ['SpawnMode']\n-                        (Removed) ['2']: pvp-season\n        ['Interchange']\n            ['BossLocationSpawn']\n                ['Killa']\n                    ['SpawnMode']\n-                        (Removed) ['2']: pvp-season\n                ['Tagilla']\n                    ['SpawnMode']\n-                        (Removed) ['2']: pvp-season\n        ['Factory Night']\n            ['BossLocationSpawn']\n                ['Tagilla']\n                    ['SpawnMode']\n-                        (Removed) ['2']: pvp-season\n                ['Cultist']\n                    ['SpawnMode']\n-                        (Removed) ['2']: pvp-season\n        ['Ground Zero (21+)']\n            ['BossLocationSpawn']\n                ['Cultist']\n                    ['SpawnMode']\n-                        (Removed) ['2']: pvp-season"
+    }
+  ],
+  "source_url": "https://changes.tarkov-changes.com/view/1268",
+  "change_count": 16
+}
