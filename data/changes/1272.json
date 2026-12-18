@@ -1,0 +1,13 @@
+{
+  "id": 1272,
+  "version": "1.3.5.1.49322",
+  "date": "Thursday, 17 December 2026 - 10:15 PM EST",
+  "files": [
+    {
+      "name": "client/locale/en/response.json",
+      "diff_text": "['data']\n+    (New) ['pages.maintenance.title']: Maintenance\n+    (New) ['6b22880f081811e67405aa55 0']: In-game compensation for the Escape from Tarkov’s downtime during technical maintenance "
+    }
+  ],
+  "source_url": "https://changes.tarkov-changes.com/view/1272",
+  "change_count": 2
+}
